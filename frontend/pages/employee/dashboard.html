@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard - AAI Portal</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">🏛️</div>
+                <h3>AAI INTERNAL PORTAL</h3>
+                <p>EMPLOYEE WORKSPACE</p>
+            </div>
+            <div class="sidebar-user">
+                Welcome, <strong id="sidebar-user-name">Loading...</strong>
+                <span id="sidebar-user-dept" style="display: block; font-size: 11px; color: #a0c4ff;">ATM Dept</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="/pages/employee/dashboard.html" class="active"><span class="nav-icon">📊</span> Dashboard</a>
+                <a href="/pages/employee/new-complaint.html"><span class="nav-icon">📝</span> Submit Complaint</a>
+                <a href="/pages/employee/my-complaints.html"><span class="nav-icon">📂</span> My Complaints</a>
+                <div class="sidebar-footer">
+                    <a href="#" onclick="handleLogout()"><span class="nav-icon">🚪</span> Logout</a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="main-content">
+            <header class="top-header">
+                <h1>Employee Dashboard</h1>
+                <div class="header-right">
+                    <span>Airports Authority of India</span>
+                </div>
+            </header>
+
+            <div class="content">
+                <!-- Stats Summary Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card card-total">
+                        <div class="stat-number" id="total-count">0</div>
+                        <div class="stat-label">Total Submitted</div>
+                    </div>
+                    <div class="stat-card card-open">
+                        <div class="stat-number" id="open-count">0</div>
+                        <div class="stat-label">Open</div>
+                    </div>
+                    <div class="stat-card card-assigned">
+                        <div class="stat-number" id="assigned-count">0</div>
+                        <div class="stat-label">Assigned</div>
+                    </div>
+                    <div class="stat-card card-progress">
+                        <div class="stat-number" id="progress-count">0</div>
+                        <div class="stat-label">In Progress</div>
+                    </div>
+                    <div class="stat-card card-resolved">
+                        <div class="stat-number" id="resolved-count">0</div>
+                        <div class="stat-label">Resolved</div>
+                    </div>
+                    <div class="stat-card card-closed">
+                        <div class="stat-number" id="closed-count">0</div>
+                        <div class="stat-label">Closed</div>
+                    </div>
+                </div>
+
+                <!-- Recent Complaints List -->
+                <div class="table-container">
+                    <h3>Recent Complaints</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 80px;">ID</th>
+                                <th>Subject</th>
+                                <th>Category</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+                                <th>Date Submitted</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recent-table-body">
+                            <tr>
+                                <td colspan="6" class="empty-state">Loading dashboard stats and complaints...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/employee-dashboard.js"></script>
+</body>
+</html>

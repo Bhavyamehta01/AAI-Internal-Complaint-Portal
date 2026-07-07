@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Complaints - AAI Portal</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">🏛️</div>
+                <h3>AAI INTERNAL PORTAL</h3>
+                <p>ADMIN CONTROL CENTER</p>
+            </div>
+            <div class="sidebar-user">
+                Welcome, <strong id="sidebar-user-name">Loading...</strong>
+                <span id="sidebar-user-dept" style="display: block; font-size: 11px; color: #a0c4ff;">Loading...</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="/pages/admin/dashboard.html"><span class="nav-icon">📊</span> Dashboard</a>
+                <a href="/pages/admin/complaints.html" class="active"><span class="nav-icon">📂</span> All Complaints</a>
+                <div class="sidebar-footer">
+                    <a href="#" onclick="handleLogout()"><span class="nav-icon">🚪</span> Logout</a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="main-content">
+            <header class="top-header">
+                <h1>Manage All Complaints</h1>
+                <div class="header-right">
+                    <span>Airports Authority of India</span>
+                </div>
+            </header>
+
+            <div class="content">
+                <!-- Filters and Search Bar -->
+                <div class="filters-bar">
+                    <div class="form-group">
+                        <label for="search-input">Search Title/Desc</label>
+                        <input type="text" id="search-input" placeholder="e.g. WiFi offline">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="filter-dept">Department</label>
+                        <select id="filter-dept">
+                            <option value="">-- All Departments --</option>
+                            <option value="Air Traffic Management (ATM)">Air Traffic Management (ATM)</option>
+                            <option value="Communication, Navigation &amp; Surveillance (CNS)">Communication, Navigation &amp; Surveillance (CNS)</option>
+                            <option value="Airport Operations">Airport Operations</option>
+                            <option value="Information Technology (IT)">Information Technology (IT)</option>
+                            <option value="Electrical">Electrical</option>
+                            <option value="Mechanical">Mechanical</option>
+                            <option value="Civil Engineering">Civil Engineering</option>
+                            <option value="Fire Services">Fire Services</option>
+                            <option value="Aviation Security">Aviation Security</option>
+                            <option value="Finance &amp; Accounts">Finance &amp; Accounts</option>
+                            <option value="Human Resources (HR)">Human Resources (HR)</option>
+                            <option value="Commercial">Commercial</option>
+                            <option value="Medical Services">Medical Services</option>
+                            <option value="Administration">Administration</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="filter-priority">Priority</label>
+                        <select id="filter-priority">
+                            <option value="">-- All --</option>
+                            <option value="Low">Low</option>
+                            <option value="Medium">Medium</option>
+                            <option value="High">High</option>
+                            <option value="Critical">Critical</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="filter-status">Status</label>
+                        <select id="filter-status">
+                            <option value="">-- All Statuses --</option>
+                            <option value="Open">Open</option>
+                            <option value="Assigned">Assigned</option>
+                            <option value="In Progress">In Progress</option>
+                            <option value="Resolved">Resolved</option>
+                            <option value="Closed">Closed</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="filter-from-date">From Date</label>
+                        <input type="date" id="filter-from-date">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="filter-to-date">To Date</label>
+                        <input type="date" id="filter-to-date">
+                    </div>
+
+                    <div class="filter-actions">
+                        <button id="apply-filters-btn" class="btn btn-primary">Filter</button>
+                        <button id="reset-filters-btn" class="btn btn-secondary">Reset</button>
+                    </div>
+                </div>
+
+                <!-- Complaints Table Container -->
+                <div class="table-container">
+                    <h3>All User Complaints</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 80px;">ID</th>
+                                <th>Submitted By</th>
+                                <th>Department</th>
+                                <th>Subject</th>
+                                <th>Category</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+                                <th>Submitted On</th>
+                            </tr>
+                        </thead>
+                        <tbody id="complaints-table-body">
+                            <tr>
+                                <td colspan="8" class="empty-state">Loading complaints database records...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/admin-complaints.js"></script>
+</body>
+</html>

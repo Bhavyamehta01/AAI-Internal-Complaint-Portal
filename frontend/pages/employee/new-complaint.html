@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Complaint - AAI Portal</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">🏛️</div>
+                <h3>AAI INTERNAL PORTAL</h3>
+                <p>EMPLOYEE WORKSPACE</p>
+            </div>
+            <div class="sidebar-user">
+                Welcome, <strong id="sidebar-user-name">Loading...</strong>
+                <span id="sidebar-user-dept" style="display: block; font-size: 11px; color: #a0c4ff;">Loading...</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="/pages/employee/dashboard.html"><span class="nav-icon">📊</span> Dashboard</a>
+                <a href="/pages/employee/new-complaint.html" class="active"><span class="nav-icon">📝</span> Submit Complaint</a>
+                <a href="/pages/employee/my-complaints.html"><span class="nav-icon">📂</span> My Complaints</a>
+                <div class="sidebar-footer">
+                    <a href="#" onclick="handleLogout()"><span class="nav-icon">🚪</span> Logout</a>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="main-content">
+            <header class="top-header">
+                <h1>Submit Internal Complaint</h1>
+                <div class="header-right">
+                    <span>Airports Authority of India</span>
+                </div>
+            </header>
+
+            <div class="content">
+                <a href="/pages/employee/dashboard.html" class="back-link">← Back to Dashboard</a>
+
+                <div class="form-card">
+                    <div id="form-error" class="alert alert-error hidden"></div>
+                    <div id="form-success" class="alert alert-success hidden"></div>
+
+                    <form id="complaint-form">
+                        <div class="form-group">
+                            <label for="subject">Complaint Subject / Title <span class="required">*</span></label>
+                            <input type="text" id="subject" required placeholder="Brief title of the issue (e.g. Printer offline)">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="department">Target Department <span class="required">*</span></label>
+                                <select id="department" required>
+                                    <option value="" disabled selected>-- Select Department --</option>
+                                    <option value="Air Traffic Management (ATM)">Air Traffic Management (ATM)</option>
+                                    <option value="Communication, Navigation &amp; Surveillance (CNS)">Communication, Navigation &amp; Surveillance (CNS)</option>
+                                    <option value="Airport Operations">Airport Operations</option>
+                                    <option value="Information Technology (IT)">Information Technology (IT)</option>
+                                    <option value="Electrical">Electrical</option>
+                                    <option value="Mechanical">Mechanical</option>
+                                    <option value="Civil Engineering">Civil Engineering</option>
+                                    <option value="Fire Services">Fire Services</option>
+                                    <option value="Aviation Security">Aviation Security</option>
+                                    <option value="Finance &amp; Accounts">Finance &amp; Accounts</option>
+                                    <option value="Human Resources (HR)">Human Resources (HR)</option>
+                                    <option value="Commercial">Commercial</option>
+                                    <option value="Medical Services">Medical Services</option>
+                                    <option value="Administration">Administration</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="category">Category <span class="required">*</span></label>
+                                <select id="category" required>
+                                    <option value="" disabled selected>-- Select Category --</option>
+                                    <option value="Network Issue">Network Issue</option>
+                                    <option value="Printer Issue">Printer Issue</option>
+                                    <option value="Email Issue">Email Issue</option>
+                                    <option value="Software">Software</option>
+                                    <option value="Hardware">Hardware</option>
+                                    <option value="Internet">Internet</option>
+                                    <option value="CCTV">CCTV</option>
+                                    <option value="System Issue">System Issue</option>
+                                    <option value="Access Request">Access Request</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="priority">Priority <span class="required">*</span></label>
+                                <select id="priority" required>
+                                    <option value="Low">Low</option>
+                                    <option value="Medium" selected>Medium</option>
+                                    <option value="High">High</option>
+                                    <option value="Critical">Critical</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="location">Location / Office / Room No.</label>
+                                <input type="text" id="location" placeholder="e.g. Server Room, 2nd Floor, Terminal 2">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="description">Detailed Description <span class="required">*</span></label>
+                            <textarea id="description" required placeholder="Describe the problem, steps to reproduce, or details to help resolve it."></textarea>
+                        </div>
+
+                        <div style="margin-top: 10px;">
+                            <button type="submit" class="btn btn-primary">Submit Complaint</button>
+                            <button type="reset" class="btn btn-secondary">Reset Form</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/new-complaint.js"></script>
+</body>
+</html>
