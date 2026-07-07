@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "serve": "NODE_ENV=development node backend/server.js",
     "dev": "vercel dev",
     "build": "echo \"No build step needed for static assets\""
   },

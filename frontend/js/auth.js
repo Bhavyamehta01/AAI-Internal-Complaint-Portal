@@ -3,15 +3,9 @@
 // =============================================
 
 document.addEventListener('DOMContentLoaded', () => {
-    // Redirect already logged-in users directly to their dashboards
-    const currentUser = getUser();
-    if (currentUser) {
-        if (currentUser.role === 'admin') {
-            window.location.href = '/pages/admin/dashboard.html';
-        } else {
-            window.location.href = '/pages/employee/dashboard.html';
-        }
-    }
+    // Always clear any existing session on login page load
+    // so user must login fresh every time they visit root
+    removeToken();
 
     const loginForm = document.getElementById('login-form');
     if (loginForm) {

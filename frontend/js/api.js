@@ -133,7 +133,16 @@ async function apiRequest(endpoint, method = 'GET', body = null) {
 
     try {
         const response = await fetch(`${API_BASE_URL}/api${endpoint}`, config);
-        const data = await response.json();
+        const contentType = response.headers.get('content-type') || '';
+        let data;
+        if (contentType.includes('application/json')) {
+            data = await response.json();
+        } else {
+            // Fallback to raw text (e.g., HTML error page)
+            const text = await response.text();
+            console.warn(`Expected JSON but received ${contentType}:`, text);
+            data = { error: text };
+        }
 
         if (!response.ok) {
             if (response.status === 401 || response.status === 403) {

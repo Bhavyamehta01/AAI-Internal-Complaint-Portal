@@ -2,8 +2,9 @@
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
+import authRouter from '../backend/routes/auth.js';
+import complaintsRouter from '../backend/routes/complaints.js';
 import dashboardRouter from '../backend/routes/dashboard.js';
-import authMiddleware from '../backend/middleware/auth.js';
 
 dotenv.config();
 
@@ -11,10 +12,9 @@ const app = express();
 app.use(cors({ origin: process.env.CORS_ORIGIN || '*' }));
 app.use(express.json());
 
-// Example auth middleware (you already have it in backend/middleware/auth.js)
-app.use('/api/auth', authMiddleware);
-
-// Attach your existing routes under /api/dashboard, etc.
+// Attach routes
+app.use('/api/auth', authRouter);
+app.use('/api/complaints', complaintsRouter);
 app.use('/api/dashboard', dashboardRouter);
 
 // Export the handler for Vercel
