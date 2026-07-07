@@ -109,11 +109,8 @@ The application will be running at **`http://localhost:5000`**. You can visit th
 The following test users are created by the database seed script:
 
 - **Admin User**:
-  - Email: `admin@aai.aero`
-  - Password: `admin123`
+  - Email: `Bhavyamehta@aai.aero`
+  - Password: `bhavyamehta
 - **Employee User 1**:
-  - Email: `rajesh@aai.aero`
-  - Password: `password123`
-- **Employee User 2**:
-  - Email: `priya@aai.aero`
-  - Password: `password123`
+  - Email: `krishmehta@aai.aero`
+  - Password: `krishmehta`
