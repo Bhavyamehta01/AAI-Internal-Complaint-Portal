@@ -32,9 +32,9 @@ A simple, beginner-friendly, and complete Internal Complaint Portal for the Airp
 ├── frontend/
 │   ├── index.html             # Login Page (AAI Theme)
 │   ├── css/
-│   │   └── style.css          # Government blue/white stylesheet
+│   │   └── style.css          # Government blue/white stylesheet (dark mode ready)
 │   ├── js/
-│   │   ├── api.js             # API request helpers
+│   │   ├── api.js             # API request helpers, auth utils & theme switcher
 │   │   ├── auth.js            # Login handling script
 │   │   ├── employee-dashboard.js
 │   │   ├── new-complaint.js
@@ -53,8 +53,9 @@ A simple, beginner-friendly, and complete Internal Complaint Portal for the Airp
 │           ├── dashboard.html
 │           ├── complaints.html
 │           └── complaint-detail.html
-└── database/
-    └── schema.sql             # SQL script for schema creation
+├── database/
+│   └── schema.sql             # SQL script for schema creation
+└── start-portal.sh            # Shell script to start the server
 ```
 
 ---
@@ -64,7 +65,7 @@ A simple, beginner-friendly, and complete Internal Complaint Portal for the Airp
 ### Step 1: Clone & Configure Database
 
 1. Open your MySQL client (e.g. MySQL Workbench, phpMyAdmin, or terminal CLI).
-2. Execute the queries inside [database/schema.sql](file:///Users/krishmehta/Documents/2%20project/database/schema.sql) to create the `aai_complaints` database and its tables.
+2. Execute the queries inside `database/schema.sql` to create the `aai_complaints` database and its tables.
 
 ### Step 2: Configure Environment Variables
 
@@ -72,7 +73,7 @@ A simple, beginner-friendly, and complete Internal Complaint Portal for the Airp
 2. Rename `.env.example` to `.env`.
 3. Open `.env` and fill in your MySQL credentials:
    ```env
-   PORT=5000
+   PORT=3000
    DB_HOST=127.0.0.1
    DB_USER=your_mysql_username
    DB_PASSWORD=your_mysql_password
@@ -93,14 +94,23 @@ To insert the default test accounts (using bcrypt-hashed passwords), run:
 npm run seed
 ```
 
+> ⚠️ **Warning:** `npm run seed` deletes ALL existing complaints, remarks, and users before inserting fresh data. Only run this once during the initial setup. Running it again will permanently erase any real complaints submitted by employees.
+
 ### Step 4: Run the Application
 
-Start the Express server:
+**Option 1 — Using the shell script:**
 ```bash
+chmod +x start-portal.sh
+./start-portal.sh
+```
+
+**Option 2 — Manually:**
+```bash
+cd backend
 npm start
 ```
 
-The application will be running at **`http://localhost:5000`**. You can visit this address in your browser to access the portal. The Express backend serves all the static frontend pages automatically.
+The application will be running at **`http://localhost:3000`**. You can visit this address in your browser to access the portal. The Express backend serves all the static frontend pages automatically.
 
 ---
 
@@ -110,7 +120,7 @@ The following test users are created by the database seed script:
 
 - **Admin User**:
   - Email: `Bhavyamehta@aai.aero`
-  - Password: `bhavyamehta
+  - Password: `bhavyamehta`
 - **Employee User 1**:
   - Email: `krishmehta@aai.aero`
   - Password: `krishmehta`

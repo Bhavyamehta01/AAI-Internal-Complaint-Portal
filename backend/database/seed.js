@@ -1,8 +1,34 @@
 const mysql = require('mysql2/promise');
 const bcrypt = require('bcrypt');
+const readline = require('readline');
 require('dotenv').config();
 
+// ─── Safety Guard: Confirm before wiping data ───────────────────────────────
+// Pass --force flag to skip confirmation (e.g. for CI/CD environments)
+const forceMode = process.argv.includes('--force');
+
+function askConfirmation(question) {
+    return new Promise((resolve) => {
+        const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
+        rl.question(question, (answer) => {
+            rl.close();
+            resolve(answer.trim().toLowerCase());
+        });
+    });
+}
+
 async function seed() {
+    if (!forceMode) {
+        console.log('\n⚠️  WARNING: This will DELETE ALL existing complaints, remarks, and users!');
+        console.log('   Any complaints submitted by employees will be permanently lost.\n');
+        const answer = await askConfirmation('Are you sure you want to reset the database? Type "yes" to confirm: ');
+        if (answer !== 'yes') {
+            console.log('\n✅ Seed cancelled. Your existing data is safe.\n');
+            process.exit(0);
+        }
+        console.log('');
+    }
+
     const connection = await mysql.createConnection({
         host: process.env.DB_HOST || '127.0.0.1',
         user: process.env.DB_USER || 'root',

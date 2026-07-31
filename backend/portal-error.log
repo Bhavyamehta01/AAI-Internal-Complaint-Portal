@@ -1,0 +1,126 @@
+Submit complaint error: Error: Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))
+    at /Users/krishmehta/Documents/2 project/backend/routes/complaints.js:71:37
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at authenticateJWT (/Users/krishmehta/Documents/2 project/backend/middleware/auth.js:13:12)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at /Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:284:15
+    at router.process_params (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:346:12) {
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))',
+  sql: 'INSERT INTO complaints (user_id, subject, department, category, priority, description, location, status) \n' +
+    "             VALUES (0, 'Office Wi-Fi Connectivity Issue', 'Airport Operations', 'Network Issue', 'Medium', 'The office Wi-Fi in the Operations Block has been experiencing frequent disconnections since this morning. Employees are unable to access internal applications and emails, affecting day-to-day operations. Kindly investigate the network equipment and restore stable connectivity at the earliest.', 'Operations Block – 2nd Floor', 'Open')"
+}
+Submit complaint error: Error: Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))
+    at /Users/krishmehta/Documents/2 project/backend/routes/complaints.js:71:37
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at authenticateJWT (/Users/krishmehta/Documents/2 project/backend/middleware/auth.js:13:12)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at /Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:284:15
+    at router.process_params (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:346:12) {
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))',
+  sql: 'INSERT INTO complaints (user_id, subject, department, category, priority, description, location, status) \n' +
+    "             VALUES (0, 'Office Wi-Fi Connectivity Issue', 'Airport Operations', 'Network Issue', 'Medium', 'The office Wi-Fi in the Operations Block has been experiencing frequent disconnections since this morning. Employees are unable to access internal applications and emails, affecting day-to-day operations. Kindly investigate the network equipment and restore stable connectivity at the earliest.', 'Operations Block – 2nd Floor', 'Open')"
+}
+Submit complaint error: Error: Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))
+    at /Users/krishmehta/Documents/2 project/backend/routes/complaints.js:71:37
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at authenticateJWT (/Users/krishmehta/Documents/2 project/backend/middleware/auth.js:13:12)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at /Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:284:15
+    at router.process_params (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:346:12) {
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))',
+  sql: 'INSERT INTO complaints (user_id, subject, department, category, priority, description, location, status) \n' +
+    "             VALUES (0, 'Office Wi-Fi Connectivity Issue', 'Airport Operations', 'Network Issue', 'Medium', 'The office Wi-Fi in the Operations Block has been experiencing frequent disconnections since this morning. Employees are unable to access internal applications and emails, affecting day-to-day operations. Kindly investigate the network equipment and restore stable connectivity at the earliest.', 'Operations Block – 2nd Floor', 'Open')"
+}
+Submit complaint error: Error: Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))
+    at /Users/krishmehta/Documents/2 project/backend/routes/complaints.js:71:37
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at authenticateJWT (/Users/krishmehta/Documents/2 project/backend/middleware/auth.js:13:12)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at /Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:284:15
+    at router.process_params (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:346:12) {
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))',
+  sql: 'INSERT INTO complaints (user_id, subject, department, category, priority, description, location, status) \n' +
+    "             VALUES (0, 'Office Wi-Fi Connectivity Issue', 'Airport Operations', 'Network Issue', 'Medium', 'The office Wi-Fi in the Operations Block has been experiencing frequent disconnections since this morning. Employees are unable to access internal applications and emails, affecting day-to-day operations. Kindly investigate the network equipment and restore stable connectivity at the earliest.', 'Operations Block – 2nd Floor', 'Open')"
+}
+Submit complaint error: Error: Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))
+    at /Users/krishmehta/Documents/2 project/backend/routes/complaints.js:71:37
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at authenticateJWT (/Users/krishmehta/Documents/2 project/backend/middleware/auth.js:13:12)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at /Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:284:15
+    at router.process_params (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:346:12) {
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))',
+  sql: 'INSERT INTO complaints (user_id, subject, department, category, priority, description, location, status) \n' +
+    "             VALUES (0, 'Office Wi-Fi Connectivity Issue', 'Airport Operations', 'Network Issue', 'Medium', 'The office Wi-Fi in the Operations Block has been experiencing frequent disconnections since this morning. Employees are unable to access internal applications and emails, affecting day-to-day operations. Kindly investigate the network equipment and restore stable connectivity at the earliest.', 'Operations Block – 2nd Floor', 'Open')"
+}
+Submit complaint error: Error: Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))
+    at /Users/krishmehta/Documents/2 project/backend/routes/complaints.js:71:37
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at authenticateJWT (/Users/krishmehta/Documents/2 project/backend/middleware/auth.js:13:12)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at /Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:284:15
+    at router.process_params (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:346:12) {
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))',
+  sql: 'INSERT INTO complaints (user_id, subject, department, category, priority, description, location, status) \n' +
+    "             VALUES (0, 'Office Wi-Fi Connectivity Issue', 'Airport Operations', 'Network Issue', 'Medium', 'The office Wi-Fi in the Operations Block has been experiencing frequent disconnections since this morning. Employees are unable to access internal applications and emails, affecting day-to-day operations. Kindly investigate the network equipment and restore stable connectivity at the earliest.', 'Operations Block – 2nd Floor', 'Open')"
+}
+Submit complaint error: Error: Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))
+    at /Users/krishmehta/Documents/2 project/backend/routes/complaints.js:71:37
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at authenticateJWT (/Users/krishmehta/Documents/2 project/backend/middleware/auth.js:13:12)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at next (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:149:13)
+    at Route.dispatch (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/route.js:119:3)
+    at Layer.handle [as handle_request] (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/layer.js:95:5)
+    at /Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:284:15
+    at router.process_params (/Users/krishmehta/Documents/2 project/backend/node_modules/express/lib/router/index.js:346:12) {
+  code: 'ER_NO_REFERENCED_ROW_2',
+  errno: 1452,
+  sqlState: '23000',
+  sqlMessage: 'Cannot add or update a child row: a foreign key constraint fails (`aai_complaints`.`complaints`, CONSTRAINT `complaints_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`))',
+  sql: 'INSERT INTO complaints (user_id, subject, department, category, priority, description, location, status) \n' +
+    "             VALUES (0, 'Office Wi-Fi Connectivity Issue', 'Airport Operations', 'Network Issue', 'Medium', 'The office Wi-Fi in the Operations Block has been experiencing frequent disconnections since this morning. Employees are unable to access internal applications and emails, affecting day-to-day operations. Kindly investigate the network equipment and restore stable connectivity at the earliest.', 'Operations Block – 2nd Floor', 'Open')"
+}

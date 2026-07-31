@@ -1,18 +1,7 @@
 const jwt = require('jsonwebtoken');
-const isDev = process.env.NODE_ENV === 'development';
-function maybeSkipAuth(req) {
-  return isDev && req.headers.host && req.headers.host.includes('localhost');
-}
 
 // Verify JWT and assign req.user
 function authenticateJWT(req, res, next) {
-  // Development shortcut – skip JWT validation for localhost requests
-  if (maybeSkipAuth(req)) {
-    // Attach a dummy admin user so downstream code works
-    req.user = { id: 0, name: 'dev‑user', role: 'admin' };
-    return next();
-  }
-
   const authHeader = req.headers.authorization;
 
   if (authHeader && authHeader.startsWith('Bearer ')) {
